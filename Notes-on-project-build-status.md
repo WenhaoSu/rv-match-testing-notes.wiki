@@ -5,3 +5,4 @@
 | scrypt | https://github.com/Tarsnap/scrypt | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/scrypt/README.md) |
 | bogosort | https://github.com/samirahmed/bogosort |  |
 | bogosort_small | https://github.com/runtimeverification/rv-match_testing/tree/master/tests/bogosort | Build successfully..no errors..but taking around 400-500 times the time taken by gcc | 
+| spin | http://spinroot.com/spin/Src/spin647.tar.gz |  |
