@@ -2,5 +2,5 @@
 
 | Project | Link | Notes |
 | ----------- | ----------- | ----------- |
-| scrypt |  |  |
-| bogosort |  |  |
+| scrypt | https://github.com/Tarsnap/scrypt |  |
+| bogosort | https://github.com/samirahmed/bogosort |  |
