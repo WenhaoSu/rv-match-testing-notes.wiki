@@ -21,3 +21,4 @@ Here is the meaning of status icons:
 | wget | https://github.com/mirror/wget | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/wget/README.md) | :black_circle: |
 | libuv | https://github.com/libuv/libuv | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/libuv/README.md) | :red_circle: |
 | dpkg |  https://salsa.debian.org/dpkg-team/dpkg.git | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/dpkg/README.md) | :black_circle: |
+| remotery | https://github.com/Celtoys/Remotery.git | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/remotery/README.md) | :black_circle: |
