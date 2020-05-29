@@ -21,5 +21,6 @@ Here is the meaning of status icons:
 | mawk | https://invisible-island.net/mawk/mawk.html | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/mawk/README.md) | :red_circle: :large_blue_diamond: |
 | wget | https://github.com/mirror/wget | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/wget/README.md) | :black_circle: |
 | libuv | https://github.com/libuv/libuv | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/libuv/README.md) | :red_circle: |
-| dpkg |  https://salsa.debian.org/dpkg-team/dpkg.git | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/dpkg/README.md) | :black_circle: |
-| remotery | https://github.com/Celtoys/Remotery.git | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/remotery/README.md) | :black_circle: :large_blue_diamond: |
+| dpkg |  https://salsa.debian.org/dpkg-team/dpkg | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/dpkg/README.md) | :black_circle: |
+| remotery | https://github.com/Celtoys/Remotery | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/remotery/README.md) | :black_circle: :large_blue_diamond: |
+| coreutils | https://github.com/coreutils/coreutils | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/coreutils/README.md) | :black_circle: |
