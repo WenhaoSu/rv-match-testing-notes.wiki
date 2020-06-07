@@ -23,4 +23,4 @@ Here is the meaning of status icons:
 | libuv | https://github.com/libuv/libuv | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/libuv/README.md) | :red_circle: |
 | dpkg |  https://salsa.debian.org/dpkg-team/dpkg | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/dpkg/README.md) | :black_circle: |
 | remotery | https://github.com/Celtoys/Remotery | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/remotery/README.md) | :black_circle: :large_blue_diamond: |
-| coreutils | https://github.com/coreutils/coreutils | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/coreutils/README.md) | :black_circle: |
+| coreutils | https://github.com/coreutils/coreutils | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/coreutils/README.md) | :black_circle: :large_blue_diamond: |
