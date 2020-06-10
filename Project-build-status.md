@@ -11,8 +11,7 @@ Here is the meaning of status icons:
 | Project | Link | Notes | Status |
 | ----------- | ----------- | ----------- | ----------- |
 | scrypt | https://github.com/Tarsnap/scrypt | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/scrypt/README.md) | :black_circle: |
-| bogosort | https://github.com/samirahmed/bogosort |  |
-| bogosort_small | https://github.com/runtimeverification/rv-match_testing/tree/master/tests/bogosort | Build successfully..no errors..but taking around 400-500 times the time taken by gcc | :heavy_check_mark: |
+| bogosort | https://github.com/runtimeverification/rv-match_testing/tree/master/tests/bogosort | Build successfully..no errors..but taking around 400-500 times the time taken by gcc | :heavy_check_mark: |
 | spin | http://spinroot.com/spin/Src/spin647.tar.gz | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/spin/README.md) | :heavy_check_mark: |
 | tcpdump | https://github.com/the-tcpdump-group/tcpdump | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/tcpdump/README.md) | :red_circle: :large_blue_diamond: |
 | vim | https://github.com/vim/vim | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/vim/README.md) | :black_circle: |
