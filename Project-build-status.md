@@ -11,12 +11,12 @@ Here is the meaning of status icons:
 | Project | Link | Notes | Status |
 | ----------- | ----------- | ----------- | ----------- |
 | scrypt | https://github.com/Tarsnap/scrypt | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/scrypt/README.md) | :black_circle: |
-| bogosort | https://github.com/runtimeverification/rv-match_testing/tree/master/tests/bogosort | Build successfully..no errors..but taking around 400-500 times the time taken by gcc | :heavy_check_mark: |
+| bogosort | https://github.com/runtimeverification/rv-match_testing/tree/master/tests/bogosort | Build successfully | :heavy_check_mark: |
 | spin | http://spinroot.com/spin/Src/spin647.tar.gz | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/spin/README.md) | :heavy_check_mark: |
 | tcpdump | https://github.com/the-tcpdump-group/tcpdump | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/tcpdump/README.md) | :red_circle: :large_blue_diamond: |
 | vim | https://github.com/vim/vim | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/vim/README.md) | :black_circle: |
 | libpcap | https://github.com/the-tcpdump-group/libpcap.git | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/libpcap/README.md) | :large_orange_diamond: |
-| getty | https://github.com/StarchLinux/getty | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/getty/README.md) | :black_circle: :large_blue_diamond: |
+| getty | https://github.com/StarchLinux/getty | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/getty/README.md) | :black_circle: :large_blue_diamond: :heavy_check_mark: |
 | mawk | https://invisible-island.net/mawk/mawk.html | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/mawk/README.md) | :red_circle: :large_blue_diamond: |
 | wget | https://github.com/mirror/wget | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/wget/README.md) | :black_circle: |
 | libuv | https://github.com/libuv/libuv | [Testing results](https://github.com/WenhaoSu/rv-match-testing-notes/blob/master/tests/libuv/README.md) | :red_circle: |
